@@ -1,4 +1,3 @@
-# Einrichtung
 1. Lege am besten in der Übersicht eine neue _Kategrie_ z. B. mit dem Namen ``Pakete`` oder ``Zustellungen`` an.  
    Als _‚Symbol‘_ kannst du z. B. ``mdi:package-variant-closed`` nutzen.
 1. Füge eine neue _Karte_ hinzu.
