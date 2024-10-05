@@ -1,3 +1,5 @@
+**HOME ASSISTANT 17TRACK DEUTSCH**
+
 Mit diesen Markdown-Dateien werden die Ausgaben der 17TRACK-Integration im Frontend von Home Assistant in die deutsche Sprache übersetzt.
 
 Dies sind Markdown-Dateien, deren Inhalt im Dashboard von Home Assistant als _Markdown-Karten_ genutzt werden können.
