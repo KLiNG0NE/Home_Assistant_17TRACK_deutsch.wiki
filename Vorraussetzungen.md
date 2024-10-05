@@ -37,7 +37,17 @@ Website von Home Assistant – [www.home-assistant.io](https://www.home-assista
 
 ### Grundlegende Kenntnisse in dem Bedienkonzept von Home Assistant
 
-(Noch nicht fertig gestellt)
+Wer sich mit Begriffen wie _Entität_ und _Integration_ nicht auskennt, sollte sich die Grundlagen aneignen.
+
+#### Grundlagen-Videos – Home Assistant Bedienung
+
+Home Assistant Grundlagen für Anfänger - From Zero to Hero – [youtube.com/@simon42](https://www.youtube.com/watch?v=vYVVRySM0B0&t=123s)
+
+#### Home Asiistant – Dokumentation
+
+Weiterführende Infos bietet die offizielle Dokumentation:
+
+Offizielle Dokumentation zu Home Assistant – [home-assistant.io/docs](https://www.home-assistant.io/docs/)
 
 ---
 
