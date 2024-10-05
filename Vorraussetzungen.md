@@ -1,3 +1,5 @@
+Hier werden die Voraussetzung beschrieben, die du benötigst um dieses Projekt umzusetzen.
+
 1. Benutzerkonto _(kostenlos)_ bei 17TRACK:  
    [17track.net](https://www.17track.net/de)
 1. Installation der Integration von 17TRACK in Home Assistant:  
