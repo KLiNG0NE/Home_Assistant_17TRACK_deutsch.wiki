@@ -12,3 +12,16 @@ Hier werden die Voraussetzung beschrieben, die du benötigst, um das Projekt **H
    Website der 17TRACK-Integration: [home-assistant.io](https://www.home-assistant.io/integrations/seventeentrack/)
 
 Die _Sendungsnummern_ der Pakete werden anschließend auf der Website von 17TRACK eingetragen. (Diese erhalten wir im Allgemeinen von dem Versender des Pakets, z. B. von einem Online-Händler.) – Der Eintrag _‚Memo‘_ sollte am besten einen Hinweis zum Paket beinhalten. Dieser wird später als „Paketname“ angezeigt.
+
+---
+
+### Funktionierende Einrichtung des Automatisierungssystems Home Assistant
+
+Eine funktionierende Einrichtung von **Home Assistant** ist _unerlässlich_ für dieses Projekt:  
+Ziel ist, dass im Dashboard von Home Assistant, der Sendungsstatus unserer Paket-Sendungen, angezeigt wird.
+
+#### Grundlagen-Video – Home Assistant Installation
+
+Da der Bereich der Home-Automatisierung durchaus Komplex sein kann, empfiehlt sich ein Grundlagen-Video zur Installation:
+
+Simon42
