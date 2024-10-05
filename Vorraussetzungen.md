@@ -9,4 +9,4 @@ Hier werden die Voraussetzung beschrieben, die du benötigst, um das Projekt **H
 1. Installation der Integration von 17TRACK in Home Assistant:  
    Website der 17TRACK-Integration: [home-assistant.io](https://www.home-assistant.io/integrations/seventeentrack/)
 
-Die _Sendungsnummern_ der Pakete werden anschließend auf der Website von 17TRACK eingetragen. (Diese erhalten wir im Allgemeinen von dem Versender des Pakets.) – Der Eintrag _‚Memo‘_ sollte am besten ein Hinweis zum Paket beinhalten. Dieser wird später als „Paketname“ angezeigt.
+Die _Sendungsnummern_ der Pakete werden anschließend auf der Website von 17TRACK eingetragen. (Diese erhalten wir im Allgemeinen von dem Versender des Pakets.) – Der Eintrag _‚Memo‘_ sollte am besten einen Hinweis zum Paket beinhalten. Dieser wird später als „Paketname“ angezeigt.
