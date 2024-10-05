@@ -2,5 +2,5 @@ Mit diesen Markdown-Dateien werden die Ausgaben der 17TRACK-Integration im Front
 
 Dies sind Markdown-Dateien, die im Frontend von Home Assistant genutzt werden können.
 
-#### Info
+**INFO**  
 Dies ist ein rein _privates_ Projekt. – Es bestehen weder mit [Home Assistant](https://www.home-assistant.io/) noch mit [17TRACK](https://www.17track.net/de) finanzielle oder anderweitige Verbindungen.
