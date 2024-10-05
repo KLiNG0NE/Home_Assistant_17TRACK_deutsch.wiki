@@ -43,7 +43,7 @@ Wer sich mit Begriffen wie _Entität_ und _Integration_ nicht auskennt, sollte s
 
 Home Assistant Grundlagen für Anfänger - From Zero to Hero – [youtube.com/@simon42](https://www.youtube.com/watch?v=vYVVRySM0B0&t=123s)
 
-#### Home Asiistant – Dokumentation
+#### Home Assistant – Dokumentation
 
 Weiterführende Infos bietet die offizielle Dokumentation:
 
