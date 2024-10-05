@@ -24,7 +24,8 @@ Ziel ist, dass im Dashboard von Home Assistant, der Sendungsstatus unserer Paket
 
 Da der Bereich der Home-Automatisierung durchaus komplex sein kann, empfehlen sich Grundlagen-Videos zur Installation:
 
-Home Assistant Installation (HA OS) – [youtube.com/@simon42](https://www.youtube.com/watch?v=ftcGOYnboU4&list=PLnQ5CgUMCvdZgdP9jXstvlZ4Lbt38WaCA)
+* Home Assistant Installation (HA OS) – [youtube.com/@simon42](https://www.youtube.com/watch?v=ftcGOYnboU4&list=PLnQ5CgUMCvdZgdP9jXstvlZ4Lbt38WaCA)
+* Home Assistant Installation auf Raspberry Pi, Mini PC (Intel NUC) oder Proxmox – [youtube.com/@haus_automation](https://www.youtube.com/watch?v=v3FekStlo28)
 
 #### Installationsart wählen
 
