@@ -20,7 +20,7 @@ Die _Sendungsnummern_ der Pakete werden anschließend auf der Website von 17TRAC
 Eine funktionierende Einrichtung von **Home Assistant** ist _unerlässlich_ für dieses Projekt:  
 Ziel ist, dass im Dashboard von Home Assistant, der Sendungsstatus unserer Paket-Sendungen, angezeigt wird.
 
-#### Grundlagen-Video – Home Assistant Installation
+#### Grundlagen-Videos – Home Assistant Installation
 
 Da der Bereich der Home-Automatisierung durchaus komplex sein kann, empfehlen sich Grundlagen-Videos zur Installation:
 
