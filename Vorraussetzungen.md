@@ -32,3 +32,21 @@ Da der Bereich der Home-Automatisierung durchaus komplex sein kann, empfehlen si
 Wer sich ein wenig mit der Installation auskennt, kann die nötigen Installations-Dateien auf der Website von Home Assistant herunterladen:
 
 Website von Home Assistant – [www.home-assistant.io](https://www.home-assistant.io/)
+
+---
+
+### Grundlegende Kenntnisse in dem Bedienkonzept von Home Assistant
+
+(Noch nicht fertig gestellt)
+
+---
+
+### Benutzerkonto bei 17TRACK
+
+(Noch nicht fertig gestellt)
+
+---
+
+### Installation der Integration von 17TRACK in Home Assistant
+
+(Noch nicht fertig gestellt)
