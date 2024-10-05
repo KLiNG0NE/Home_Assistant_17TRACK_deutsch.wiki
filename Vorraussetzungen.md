@@ -25,3 +25,9 @@ Ziel ist, dass im Dashboard von Home Assistant, der Sendungsstatus unserer Paket
 Da der Bereich der Home-Automatisierung durchaus komplex sein kann, empfehlen sich Grundlagen-Videos zur Installation:
 
 Home Assistant Installation (HA OS) – [youtube.com/@simon42](https://www.youtube.com/watch?v=ftcGOYnboU4&list=PLnQ5CgUMCvdZgdP9jXstvlZ4Lbt38WaCA)
+
+#### Installationsart wählen
+
+Wer sich ein wenig mit der Installation auskennt, kann die nötigen Installations-Dateien auf der Website von Home Assistant herunterladen:
+
+Website von Home Assistant – [www.home-assistant.io](https://www.home-assistant.io/)
