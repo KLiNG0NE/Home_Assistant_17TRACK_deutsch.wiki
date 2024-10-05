@@ -55,6 +55,10 @@ Offizielle Dokumentation zu Home Assistant – [home-assistant.io/docs](https:/
 
 (Noch nicht fertig gestellt)
 
+Ein Benutzerkonto kann _kostenlos_ auf der Website des Tracking-Service angelegt werden:
+
+Website von 17TRACK: [17track.net](https://www.17track.net/de)
+
 ---
 
 ### Installation der Integration von 17TRACK in Home Assistant
