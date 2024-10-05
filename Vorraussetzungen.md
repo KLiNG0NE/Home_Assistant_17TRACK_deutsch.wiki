@@ -59,6 +59,8 @@ Ein Benutzerkonto kann _kostenlos_ auf der Website des Tracking-Service angelegt
 
 Website von 17TRACK: [17track.net](https://www.17track.net/de)
 
+Die Anmelde-Daten werden später bei der Installation der Integration benötigt.
+
 ---
 
 ### Installation der Integration von 17TRACK in Home Assistant
