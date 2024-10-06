@@ -11,4 +11,4 @@ Derzeit besteht dieses Wiki aus folgenden Bereichen:
 * [Einrichtung](https://github.com/KLiNG0NE/Home_Assistant_17TRACK_deutsch/wiki/Einrichtung)
 * [Über das Projekt](https://github.com/KLiNG0NE/Home_Assistant_17TRACK_deutsch/wiki/%C3%9Cber-das-Projekt)
 
-_Viel Spaß mit diesem Projekt und dem Wiki_
+_Viel Spaß mit diesem Projekt und diesem Wiki_
