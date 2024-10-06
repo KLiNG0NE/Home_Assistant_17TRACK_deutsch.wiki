@@ -66,3 +66,5 @@ Die Anmelde-Daten werden später bei der Installation der Integration benötigt.
 ### Installation der Integration von 17TRACK in Home Assistant
 
 (Noch nicht fertig gestellt)
+
+Website der 17TRACK-Integration: [home-assistant.io](https://www.home-assistant.io/integrations/seventeentrack/)
