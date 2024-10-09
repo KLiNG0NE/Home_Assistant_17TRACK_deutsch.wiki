@@ -1,4 +1,6 @@
+**HOME ASSISTANT 17TRACK DEUTSCH**
 
+## Probleme bei der Übersetzung
 
 Bestimmte Übersetzungen werden nicht erkannt:  
-Diese Beginnen mit ">-"
+Diese Beginnen laut HA mit ">-[br]Text"
