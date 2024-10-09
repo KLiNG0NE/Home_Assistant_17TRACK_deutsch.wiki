@@ -1,5 +1,5 @@
 * [Home](https://github.com/KLiNG0NE/Home_Assistant_17TRACK_deutsch/wiki/)
-* [Vorraussetzungen](Vorraussetzungen)
+* [Voraussetzungen](Voraussetzungen)
 * [Einrichtung](Einrichtung)
 * [Bekannte Probleme](Bekannte-Probleme/)
 * [Über das Projekt](%C3%9Cber-das-Projekt)
