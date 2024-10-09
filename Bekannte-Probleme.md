@@ -7,7 +7,7 @@ Hier lassen sich ggf. Lösungen zu bekannten Problemen finden.
 
 ### Probleme bei der Übersetzung
 
-#### Fehlende Übersetzung
+#### 1. Fehlende Übersetzung
 
 Eigene Übersetzungen können in den Dateien in folgender Zeile ergänzt werden:  
 ``{% elif info_text == "Original" %} Übersetzung``
@@ -15,7 +15,10 @@ Eigene Übersetzungen können in den Dateien in folgender Zeile ergänzt werden:
 _Beispiel:_  
 ``{% elif info_text == "Shipment delivered" %} Sendung zugestellt``
 
-#### Bestimmte „Originale“ werden nicht erkannt
+#### 2. Bestimmte „Original“-Audrücke werden nicht erkannt
 
-Diese Beginnen laut HA mit ">-[br]Text" im Atribut
+Dieser Fehler tritt auf, wenn der Ausdruck innerhalb des Attributs der Integration besonders formatiert ist:  
+``>-``  
+``Infotext``
+
 * Wenn dieser Fehler auftritt, wird die Original-Sprache angezeigt, obwohl eine Übersetzung vorliegt.
