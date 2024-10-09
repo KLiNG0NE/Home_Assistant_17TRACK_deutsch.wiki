@@ -2,7 +2,7 @@
 
 ### Probleme melden
 
-Probleme mit diesem Projekt können im Bereich „Issues“ auf GitHub gemeldet werden.  
+Probleme mit diesem Projekt können im Bereich [„Issues“ auf GitHub](https://github.com/KLiNG0NE/Home_Assistant_17TRACK_deutsch/issues) gemeldet werden.  
 Hier lassen sich ggf. Lösungen zu bekannten Problemen finden.
 
 ### Probleme bei der Übersetzung
