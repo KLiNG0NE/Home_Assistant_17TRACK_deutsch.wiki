@@ -7,7 +7,7 @@ Dieses Projekt hat sich zum Ziel gesetzt, die Ausgaben der **17Track**-Integrati
 Derzeit besteht dieses Wiki aus folgenden Bereichen:
 
 * [Home](https://github.com/KLiNG0NE/Home_Assistant_17TRACK_deutsch/wiki/)
-* [Voraussetzungen](/Voraussetzungen)
+* [Voraussetzungen](Voraussetzungen)
 * [Einrichtung](wiki/Einrichtung)
 * [Bekannte Probleme](wiki/Bekannte-Probleme)
 * [Über das Projekt](wiki/%C3%9Cber-das-Projekt)
