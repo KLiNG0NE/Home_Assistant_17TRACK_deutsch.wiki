@@ -68,3 +68,7 @@ Die Anmelde-Daten werden später bei der Installation der Integration benötigt.
 (Noch nicht fertig gestellt)
 
 Website der 17TRACK-Integration: [home-assistant.io](https://www.home-assistant.io/integrations/seventeentrack/)
+
+---
+
+<sub>Created with&nbsp;❤️ and&nbsp;⚓ by [KLiNG0NE](https://github.com/KLiNG0NE/) in&nbsp;2024</sub>
