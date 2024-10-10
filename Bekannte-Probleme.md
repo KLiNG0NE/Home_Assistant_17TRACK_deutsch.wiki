@@ -22,3 +22,7 @@ Dieser Fehler tritt auf, wenn der Ausdruck innerhalb des Attributs der Integrati
 ``Infotext``
 
 * Wenn dieser Fehler auftritt, wird die Original-Sprache angezeigt, obwohl eine Übersetzung vorliegt.
+
+---
+
+<sub>Created with&nbsp;❤️ and&nbsp;⚓ by [KLiNG0NE](https://github.com/KLiNG0NE/) in&nbsp;2024</sub>
