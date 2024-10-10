@@ -13,3 +13,7 @@ Derzeit besteht dieses Wiki aus folgenden Bereichen:
 * [Über das Projekt](%C3%9Cber-das-Projekt)
 
 _Viel Spaß mit diesem Projekt und diesem Wiki_
+
+---
+
+<sub>Created with&nbsp;❤️ and&nbsp;⚓ by [KLiNG0NE](https://github.com/KLiNG0NE/) in&nbsp;2024</sub>
