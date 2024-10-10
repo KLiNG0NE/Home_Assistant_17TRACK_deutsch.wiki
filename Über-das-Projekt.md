@@ -6,3 +6,7 @@ Dies sind Markdown-Dateien, deren Inhalt im Dashboard von Home Assistant als _Ma
 
 **INFO**  
 Dies ist ein rein _privates_ Projekt. – Es bestehen weder mit [Home Assistant](https://www.home-assistant.io/) noch mit [17TRACK](https://www.17track.net/de) finanzielle oder anderweitige Verbindungen.
+
+---
+
+<sub>Created with&nbsp;❤️ and&nbsp;⚓ by [KLiNG0NE](https://github.com/KLiNG0NE/) in&nbsp;2024</sub>
