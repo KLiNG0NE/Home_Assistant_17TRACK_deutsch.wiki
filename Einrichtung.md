@@ -11,3 +11,6 @@ Hier wird die Einrichtung des Projekts **Home Assistant 17TRACK deutsch** beschr
 1. Füge auf gleiche Weise Karten für _„Pakete bereit zur Abholung“_ sowie _„Zugestellte Pakete“_ hinzu.
 1. Bei der Karte _„Pakete bereit zur Abholung“_ bietet es sich an, die Sichbarkeit einzuschränken. Hierzu bei _‚Sichtbarkeit‘_ die Einträge ``Entitätszustand`` die Entität ``17Track Bereit zur Abholung`` und ``Zustand ist nicht gleich`` Zustand ``0`` eintragen. – So wird diese Karte nur angezeigt, sobald Pakete zur Abholung bereit sind.
 
+---
+
+<sub>Created with&nbsp;❤️ and&nbsp;⚓ by [KLiNG0NE](https://github.com/KLiNG0NE/) in&nbsp;2024</sub>
